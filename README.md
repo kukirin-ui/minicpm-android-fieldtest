@@ -34,4 +34,4 @@ Generated code runs in a temporary folder with a timeout. It is not a full sandb
 
 ## Author
 
-Alen Požun · [@termuxSolutions](https://x.com/termuxSolutions) · built with AI assistance · MIT License
+Alen Požun · [@termuxSolutions](https://x.com/termuxSolutions) · built with AI assistance
